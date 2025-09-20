@@ -1,0 +1,30 @@
+C:\Users\egy\source\repos\Mini Fitness Tracker\Mini Fitness Tracker\bin\Debug\net8.0\Mini Fitness Tracker.exe
+C:\Users\egy\source\repos\Mini Fitness Tracker\Mini Fitness Tracker\bin\Debug\net8.0\Mini Fitness Tracker.deps.json
+C:\Users\egy\source\repos\Mini Fitness Tracker\Mini Fitness Tracker\bin\Debug\net8.0\Mini Fitness Tracker.runtimeconfig.json
+C:\Users\egy\source\repos\Mini Fitness Tracker\Mini Fitness Tracker\bin\Debug\net8.0\Mini Fitness Tracker.dll
+C:\Users\egy\source\repos\Mini Fitness Tracker\Mini Fitness Tracker\bin\Debug\net8.0\Mini Fitness Tracker.pdb
+C:\Users\egy\source\repos\Mini Fitness Tracker\Mini Fitness Tracker\obj\Debug\net8.0\Mini Fitness Tracker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\egy\source\repos\Mini Fitness Tracker\Mini Fitness Tracker\obj\Debug\net8.0\Mini Fitness Tracker.AssemblyInfoInputs.cache
+C:\Users\egy\source\repos\Mini Fitness Tracker\Mini Fitness Tracker\obj\Debug\net8.0\Mini Fitness Tracker.AssemblyInfo.cs
+C:\Users\egy\source\repos\Mini Fitness Tracker\Mini Fitness Tracker\obj\Debug\net8.0\Mini Fitness Tracker.csproj.CoreCompileInputs.cache
+C:\Users\egy\source\repos\Mini Fitness Tracker\Mini Fitness Tracker\obj\Debug\net8.0\Mini Fitness Tracker.dll
+C:\Users\egy\source\repos\Mini Fitness Tracker\Mini Fitness Tracker\obj\Debug\net8.0\refint\Mini Fitness Tracker.dll
+C:\Users\egy\source\repos\Mini Fitness Tracker\Mini Fitness Tracker\obj\Debug\net8.0\Mini Fitness Tracker.pdb
+C:\Users\egy\source\repos\Mini Fitness Tracker\Mini Fitness Tracker\obj\Debug\net8.0\Mini Fitness Tracker.genruntimeconfig.cache
+C:\Users\egy\source\repos\Mini Fitness Tracker\Mini Fitness Tracker\obj\Debug\net8.0\ref\Mini Fitness Tracker.dll
+C:\Users\egy\source\repos\Mini Fitness Tracker\Mini Fitness Tracker\bin\Debug\net8.0\Data\users.json
+C:\Users\Eman\Documents\Mini Fitness Tracker\bin\Debug\net8.0\Data\users.json
+C:\Users\Eman\Documents\Mini Fitness Tracker\bin\Debug\net8.0\Mini Fitness Tracker.exe
+C:\Users\Eman\Documents\Mini Fitness Tracker\bin\Debug\net8.0\Mini Fitness Tracker.deps.json
+C:\Users\Eman\Documents\Mini Fitness Tracker\bin\Debug\net8.0\Mini Fitness Tracker.runtimeconfig.json
+C:\Users\Eman\Documents\Mini Fitness Tracker\bin\Debug\net8.0\Mini Fitness Tracker.dll
+C:\Users\Eman\Documents\Mini Fitness Tracker\bin\Debug\net8.0\Mini Fitness Tracker.pdb
+C:\Users\Eman\Documents\Mini Fitness Tracker\obj\Debug\net8.0\Mini Fitness Tracker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Eman\Documents\Mini Fitness Tracker\obj\Debug\net8.0\Mini Fitness Tracker.AssemblyInfoInputs.cache
+C:\Users\Eman\Documents\Mini Fitness Tracker\obj\Debug\net8.0\Mini Fitness Tracker.AssemblyInfo.cs
+C:\Users\Eman\Documents\Mini Fitness Tracker\obj\Debug\net8.0\Mini Fitness Tracker.csproj.CoreCompileInputs.cache
+C:\Users\Eman\Documents\Mini Fitness Tracker\obj\Debug\net8.0\Mini Fitness Tracker.dll
+C:\Users\Eman\Documents\Mini Fitness Tracker\obj\Debug\net8.0\refint\Mini Fitness Tracker.dll
+C:\Users\Eman\Documents\Mini Fitness Tracker\obj\Debug\net8.0\Mini Fitness Tracker.pdb
+C:\Users\Eman\Documents\Mini Fitness Tracker\obj\Debug\net8.0\Mini Fitness Tracker.genruntimeconfig.cache
+C:\Users\Eman\Documents\Mini Fitness Tracker\obj\Debug\net8.0\ref\Mini Fitness Tracker.dll
