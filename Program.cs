@@ -19,6 +19,12 @@ namespace Mini_Fitness_Tracker
             Console.WriteLine("\nPlease enter your data to start:"); // Take User's info
             Console.Write("Name: ");
             string userName = Console.ReadLine();
+            while (userName.Any(char.IsDigit) || string.IsNullOrWhiteSpace(userName))
+            {
+                Console.WriteLine("Invalid. Name cannot contain numbers or be empty.");
+                Console.Write("Name: ");
+                userName = Console.ReadLine();
+            }
 
             Console.Write("Age: ");
             int userAge;

@@ -27,15 +27,36 @@ namespace Mini_Fitness_Tracker.Engine
                     case "1": // Updates user info
                         Console.Write("Enter your new name: ");
                         string newName = Console.ReadLine();
+                        while (newName.Any(char.IsDigit) || string.IsNullOrWhiteSpace(newName))
+                        {
+                            Console.WriteLine("Invalid. Name cannot contain numbers or be empty.");
+                            Console.Write("Name: ");
+                            newName = Console.ReadLine();
+                        }
 
                         Console.Write("Your new age: ");
-                        int newAge = int.Parse(Console.ReadLine());
+                        int newAge;
+                        while (!int.TryParse(Console.ReadLine(), out newAge)) // Continuously take  new age as long as it is not number
+                        {
+                            Console.WriteLine("Invalid input. Please enter a valid number for age.");
+                            Console.Write("Your new age: ");
+                        }
 
                         Console.Write("Your new weight (kg): ");
-                        double newWeight = double.Parse(Console.ReadLine());
+                        double newWeight;
+                        while (!double.TryParse(Console.ReadLine(), out newWeight)) // Continuously take  new weight as long as it is not number
+                        {
+                            Console.WriteLine("Invalid input. Please enter a valid number for weight.");
+                            Console.Write("Your new weiht (kg): ");
+                        }
 
                         Console.Write("Your new height (cm): ");
-                        double newHeight = double.Parse(Console.ReadLine());
+                        double newHeight;
+                        while (!double.TryParse(Console.ReadLine(), out newHeight)) // Continuously take  new height as long as it is not number
+                        {
+                            Console.WriteLine("Invalid input. Please enter a valid number for height.");
+                            Console.Write("Your new height (cm): ");
+                        }
 
                         CurrentUser.UpdateProfile(newName, newAge, newWeight, newHeight); // Sends the new updated data
                         Console.WriteLine("Profile updated successfully!");
@@ -58,7 +79,7 @@ namespace Mini_Fitness_Tracker.Engine
                         break;
                 }
 
-            }
+        }
 
         public void LogWorkout() // Method for a new workout 
         {

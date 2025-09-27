@@ -17,7 +17,7 @@ namespace Mini_Fitness_Tracker.UI
             Console.WriteLine("4. Save data.");
             Console.WriteLine("5. Exit.");
             Console.WriteLine("*************************************************");
-            Console.Write("Coice: ");
+            Console.Write("Choice: ");
         }
     }
 }
